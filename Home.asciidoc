@@ -1,1 +1,3 @@
 Welcome to the github-guides wiki!
+
+https://github.com/dotnet/corefx/tree/master/src/System.Drawing.Common[corefx/src/System.Drawing.Common]
