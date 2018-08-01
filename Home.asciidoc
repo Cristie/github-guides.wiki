@@ -1,1 +1,5 @@
 Welcome to the https://github.com/Cristie/github-guides[github-guides] Wiki.
+
+https://guides.github.com/[GitHub Guides]
+
+Copyright(c) Christine Sindelar. All Rights Reserved.
