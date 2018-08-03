@@ -2,4 +2,15 @@ Welcome to the https://github.com/Cristie/github-guides[github-guides] Wiki.
 
 https://guides.github.com/[GitHub Guides]
 
+https://guides.github.com/introduction/flow/[Understanding the GitHub Flow]
+
+https://guides.github.com/activities/hello-world/[Hello World]
+
+https://guides.github.com/features/pages/[Getting Started with GitHub Pages]
+
+https://guides.github.com/introduction/git-handbook/[Git Handbook]
+
+https://guides.github.com/activities/forking/[Forking Projects]
+
+
 Copyright(c) Christine Sindelar. All Rights Reserved.
