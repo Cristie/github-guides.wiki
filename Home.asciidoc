@@ -20,4 +20,6 @@ https://guides.github.com/activities/citable-code/[Making Your Code Citable]
 
 https://guides.github.com/features/issues/[Mastering Issues]
 
+https://guides.github.com/features/mastering-markdown/[Mastering Markdown]
+
 Copyright(c) Christine Sindelar. All Rights Reserved.
