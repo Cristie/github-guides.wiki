@@ -16,4 +16,6 @@ https://guides.github.com/activities/forking/[Forking Projects]
 
 https://guides.github.com/activities/socialize/[Be Social]
 
+https://guides.github.com/activities/citable-code/[Making Your Code Citable]
+
 Copyright(c) Christine Sindelar. All Rights Reserved.
